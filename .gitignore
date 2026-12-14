@@ -1,0 +1,12 @@
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+chroma_db/
+data/*.pdf
+*.log
